@@ -85,6 +85,7 @@
 | [Gauntlet Aera V3](https://cantina.xyz/code/ffe90f03-ffd0-449b-a15f-6e7702323d16/overview) |
 | [Asymmetry](https://cantina.xyz/code/3765f098-ef5c-47be-beb9-3f4ce9dcb407/overview) |
 | [StabilityDAO](https://cantina.xyz/code/e1c0be8d-0c3d-485a-a446-a582beb120b1/overview) |
+| [Morpho Midnight Adapter](https://cantina.xyz/code/78a6e652-de09-435f-918d-471243508009/overview) |
 
 ---
 
