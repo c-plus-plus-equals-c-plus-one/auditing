@@ -1,8 +1,4 @@
-**[cantina.xyz](https://cantina.xyz) | [sherlock.xyz](https://audits.sherlock.xyz/watson/KungFuPanda) | An active and focused** Sherlock & Cantina participant & **Lead Judge**
-
-**$111,158 earnings from Judging (Solo Lead Judge \+ Community Judging)**
-
-| Sherlock.xyz Solo Judge (Solo Judge) |  |
+ sherlock.xyz Lead Judge (solo work) |  |
 | ----- | ----- |
 | **Project** | **$ Earnings** |
 | [Sherlock Fluid DEX V2 Solo Judge](https://audits.sherlock.xyz/contests/1225) (150,000 USDC) | **$10,000** |
@@ -16,51 +12,156 @@
 | [Sherlock PinLink Solo Judge](https://audits.sherlock.xyz/contests/852) (14,500 USDC) | **$1,200** |
 
 
----
+<table>
+  <thead>
+    <tr>
+      <th colspan="2" align="left">
+        Sherlock.xyz Community Judge, <a href="https://audits.sherlock.xyz/leaderboards?l=judging">#38 on All-Time Sherlock Judging Leaderboard</a>, 16× 🥇 achievements
+      </th>
+    </tr>
+    <tr>
+      <th align="left">Contest</th>
+      <th align="right">Earnings</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/858/judging-leaderboard">Burve</a></td>
+      <td align="right"><strong>$1,222</strong> 🥇</td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/627/judging-leaderboard">Debita Finance V3</a></td>
+      <td align="right"><strong>$1,218</strong> 🥇</td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/749/judging-leaderboard">Peapods</a></td>
+      <td align="right"><strong>$1,123</strong> 🥈</td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/764/judging-leaderboard">Perennial V2 Update #4</a></td>
+      <td align="right"><strong>$1,004</strong> 🥇</td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/468/judging-leaderboard">Flayer</a></td>
+      <td align="right"><strong>$827</strong> 🥈</td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/1001/judging-leaderboard">Notional Exponent</a></td>
+      <td align="right"><strong>$795</strong> 🥇</td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/729/judging-leaderboard">SEDA protocol</a> (CosmosSDK/CosmWASM/Go)</td>
+      <td align="right"><strong>$688</strong> 🥈</td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/755/judging-leaderboard">Crestal Network</a></td>
+      <td align="right"><strong>$609</strong> 🥇</td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/977/judging-leaderboard">Yearn yBOLD</a></td>
+      <td align="right"><strong>$580</strong> 🥇</td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/675/judging-leaderboard">Ethos Network Financial Contracts</a></td>
+      <td align="right"><strong>$577</strong> 🥇</td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/968/judging-leaderboard">SuperFluid Locker System Update</a></td>
+      <td align="right"><strong>$550</strong> 🥇</td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/472/judging-leaderboard">Teller Lender Groups Update</a></td>
+      <td align="right"><strong>$537</strong> 🥇</td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/552/judging-leaderboard">Axion</a></td>
+      <td align="right"><strong>$515</strong> 🥇</td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/575/judging-leaderboard">Usual V1</a></td>
+      <td align="right"><strong>$508</strong> 🥈</td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/682/judging-leaderboard">Plaza Finance</a></td>
+      <td align="right"><strong>$512</strong> 🥇</td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/598/judging-leaderboard">Mento x Good$</a></td>
+      <td align="right"><strong>$510</strong> 🥈</td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/1259/judging-leaderboard">dreUSD</a></td>
+      <td align="right"><strong>$472</strong> 🥇</td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/554/judging-leaderboard">Numa</a></td>
+      <td align="right"><strong>$478</strong> 🥈</td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/569/judging-leaderboard">Autonomint Colored Dollar V1</a></td>
+      <td align="right"><strong>392 OP</strong> 🥇</td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/991/judging-leaderboard">DODO DEX (cross-chain)</a></td>
+      <td align="right"><strong>$334</strong> 🥈</td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/648/judging-leaderboard">Superfluid Locker system</a></td>
+      <td align="right"><strong>$303</strong> 🥈</td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/735/judging-leaderboard">Ethos reputation market fix review</a></td>
+      <td align="right"><strong>$282</strong> 🥈</td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/614/judging-leaderboard">HatsSignerGate v2</a></td>
+      <td align="right"><strong>$275</strong> 🥇</td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/727/judging-leaderboard">MachFi</a></td>
+      <td align="right"><strong>$300</strong> 🥇</td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/641/judging-leaderboard">Oku's New order types</a></td>
+      <td align="right"><strong>246 OP</strong> 🥇</td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/952/judging-leaderboard">LayerEdge Staking</a></td>
+      <td align="right"><strong>$233</strong> 🥈</td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/908/judging-leaderboard">LEND</a></td>
+      <td align="right"><strong>$232</strong></td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/577/judging-leaderboard">Symmio v0.8.4 update</a></td>
+      <td align="right"><strong>$211</strong></td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/791/judging-leaderboard">Yieldoor</a></td>
+      <td align="right"><strong>$155</strong></td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/647/judging-leaderboard">vVv Launchpad</a></td>
+      <td align="right"><strong>$152</strong> 🥈</td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/643/judging-leaderboard">Telcoin Update #2</a></td>
+      <td align="right"><strong>$141</strong></td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/1070/judging-leaderboard">dHedge Update</a></td>
+      <td align="right"><strong>$130</strong></td>
+    </tr>
+    <tr>
+      <td><a href="https://audits.sherlock.xyz/contests/609/judging-leaderboard">Tally ARB Staker</a></td>
+      <td align="right"><strong>$109</strong></td>
+    </tr>
+  </tbody>
+</table>
 
-**Sherlock Community Judge**
 
-[#38 on All-Time Sherlock Judging Leaderboard](https://audits.sherlock.xyz/leaderboards?l=judging) | 16× 🥇 achievements
-
-| Contest | Earnings |
-| --- | ---: |
-| [Burve](https://audits.sherlock.xyz/contests/858/judging-leaderboard) | **$1,222** 🥇 |
-| [Debita Finance V3](https://audits.sherlock.xyz/contests/627/judging-leaderboard) | **$1,218** 🥇 |
-| [Peapods](https://audits.sherlock.xyz/contests/749/judging-leaderboard) | **$1,123** 🥈 |
-| [Perennial V2 Update #4](https://audits.sherlock.xyz/contests/764/judging-leaderboard) | **$1,004** 🥇 |
-| [Flayer](https://audits.sherlock.xyz/contests/468/judging-leaderboard) | **$827** 🥈 |
-| [Notional Exponent](https://audits.sherlock.xyz/contests/1001/judging-leaderboard) | **$795** 🥇 |
-| [SEDA protocol](https://audits.sherlock.xyz/contests/729/judging-leaderboard) (CosmosSDK/CosmWASM/Go) | **$688** 🥈 |
-| [Crestal Network](https://audits.sherlock.xyz/contests/755/judging-leaderboard) | **$609** 🥇 |
-| [Yearn yBOLD](https://audits.sherlock.xyz/contests/977/judging-leaderboard) | **$580** 🥇 |
-| [Ethos Network Financial Contracts](https://audits.sherlock.xyz/contests/675/judging-leaderboard) | **$577** 🥇 |
-| [SuperFluid Locker System Update](https://audits.sherlock.xyz/contests/968/judging-leaderboard) | **$550** 🥇 |
-| [Teller Lender Groups Update](https://audits.sherlock.xyz/contests/472/judging-leaderboard) | **$537** 🥇 |
-| [Axion](https://audits.sherlock.xyz/contests/552/judging-leaderboard) | **$515** 🥇 |
-| [Usual V1](https://audits.sherlock.xyz/contests/575/judging-leaderboard) | **$508** 🥈 |
-| [Plaza Finance](https://audits.sherlock.xyz/contests/682/judging-leaderboard) | **$512** 🥇 |
-| [Mento x Good$](https://audits.sherlock.xyz/contests/598/judging-leaderboard) | **$510** 🥈 |
-| [dreUSD](https://audits.sherlock.xyz/contests/1259/judging-leaderboard) | **$472** 🥇 |
-| [Numa](https://audits.sherlock.xyz/contests/554/judging-leaderboard) | **$478** 🥈 |
-| [Autonomint Colored Dollar V1](https://audits.sherlock.xyz/contests/569/judging-leaderboard) | **392 OP** 🥇 |
-| [DODO DEX (cross-chain)](https://audits.sherlock.xyz/contests/991/judging-leaderboard) | **$334** 🥈 |
-| [Superfluid Locker system](https://audits.sherlock.xyz/contests/648/judging-leaderboard) | **$303** 🥈 |
-| [Ethos reputation market fix review](https://audits.sherlock.xyz/contests/735/judging-leaderboard) | **$282** 🥈 |
-| [HatsSignerGate v2](https://audits.sherlock.xyz/contests/614/judging-leaderboard) | **$275** 🥇 |
-| [MachFi](https://audits.sherlock.xyz/contests/727/judging-leaderboard) | **$300** 🥇 |
-| [Oku's New order types](https://audits.sherlock.xyz/contests/641/judging-leaderboard) | **246 OP** 🥇 |
-| [LayerEdge Staking](https://audits.sherlock.xyz/contests/952/judging-leaderboard) | **$233** 🥈 |
-| [LEND](https://audits.sherlock.xyz/contests/908/judging-leaderboard) | **$232** |
-| [Symmio v0.8.4 update](https://audits.sherlock.xyz/contests/577/judging-leaderboard) | **$211** |
-| [Yieldoor](https://audits.sherlock.xyz/contests/791/judging-leaderboard) | **$155** |
-| [vVv Launchpad](https://audits.sherlock.xyz/contests/647/judging-leaderboard) | **$152** 🥈 |
-| [Telcoin Update #2](https://audits.sherlock.xyz/contests/643/judging-leaderboard) | **$141** |
-| [dHedge Update](https://audits.sherlock.xyz/contests/1070/judging-leaderboard) | **$130** |
-| [Tally ARB Staker](https://audits.sherlock.xyz/contests/609/judging-leaderboard) | **$109** |
-
----
-
-| [Cantina.xyz](http://Cantina.xyz) Appointed Judge |
+| [Cantina.xyz](http://cantina.xyz) Lead Judge |
 | ----- |
 | **Project** |
 | [Aave Aptos](https://cantina.xyz/code/ad445d42-9d39-4bcf-becb-0c6c8689b767/overview) |
@@ -87,23 +188,7 @@
 | [StabilityDAO](https://cantina.xyz/code/e1c0be8d-0c3d-485a-a446-a582beb120b1/overview) |
 | [Morpho Midnight Adapter](https://cantina.xyz/code/78a6e652-de09-435f-918d-471243508009/overview) |
 
----
 
-**Immunefi                                                                                                                          \~$110,000 earnings | 3 live Highs**
+Web3 experience article: https://b612security.com/stories/aifossi#work-with-researchers-like-januarypersimmon2024
 
-[**https://immunefi.com**](https://immunefi.com)                                                                                                                          
-
-* 3 High-severity live findings (DLT \+ smart contract)  
-* 3 Medium-severity live findings
-* 1 Low-severity finding
-
----
-
-**Sherlock contests**
-$2.52K earnings
-
----
-
-<img src="https://raw.githubusercontent.com/c-plus-plus-equals-c-plus-one/auditing/refs/heads/output/github-contribution-grid-snake.svg" />
-
-
+Bug bounty earnings: $110,000 in total (3 Highs)
