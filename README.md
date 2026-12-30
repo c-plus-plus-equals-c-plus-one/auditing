@@ -16,7 +16,7 @@
   <thead>
     <tr>
       <th colspan="2" align="left">
-        Sherlock.xyz Community Judge, <a href="https://audits.sherlock.xyz/leaderboards?l=judging">#38 on All-Time Sherlock Judging Leaderboard</a>, 16× 🥇 achievements
+        Sherlock.xyz Community Judge, <a href="https://audits.sherlock.xyz/leaderboards?l=judging">#37 on All-Time Sherlock Judging Leaderboard</a>, 16× 🥇 achievements
       </th>
     </tr>
     <tr>
